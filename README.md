@@ -1,2 +1,8 @@
 # whiskerworks-fraud-service
-WhiskerWorks fraud service: part of the cat-commerce platform
+
+Owns the **fraud** domain of WhiskerWorks.
+
+## Run
+```bash
+npm ci && npm run dev
+```
